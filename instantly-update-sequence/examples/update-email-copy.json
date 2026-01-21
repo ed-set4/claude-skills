@@ -1,0 +1,28 @@
+{
+  "sequences": [
+    {
+      "steps": [
+        {
+          "type": "email",
+          "delay": 0,
+          "variants": [
+            {
+              "subject": "Updated: Quick question for {{firstName}}",
+              "body": "Hi {{firstName}},\n\nI noticed {{companyName}} and wanted to reach out with a quick question.\n\n[Updated value proposition here]\n\nWould you be open to a brief call next week?\n\nBest,\n[Your Name]"
+            }
+          ]
+        },
+        {
+          "type": "email",
+          "delay": 3,
+          "variants": [
+            {
+              "subject": "Re: Quick question for {{firstName}}",
+              "body": "Hi {{firstName}},\n\nJust following up on my previous email. I wanted to share how we've helped companies like {{companyName}}.\n\n[Updated follow-up content]\n\nBest,\n[Your Name]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "email": "john@example.com",
+    "first_name": "John",
+    "last_name": "Smith",
+    "campaign_id": "your-campaign-id-here",
+    "custom_variables": {
+      "companyName": "Acme Inc",
+      "role": "CEO",
+      "industry": "SaaS"
+    }
+  },
+  {
+    "email": "jane@example.com",
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "campaign_id": "your-campaign-id-here",
+    "custom_variables": {
+      "companyName": "TechCo",
+      "role": "CTO",
+      "industry": "Technology"
+    }
+  }
+]
