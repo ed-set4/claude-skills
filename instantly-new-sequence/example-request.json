@@ -1,0 +1,58 @@
+{
+  "name": "Example Outreach Campaign",
+  "campaign_schedule": {
+    "schedules": [
+      {
+        "name": "Business Hours EST",
+        "timing": {
+          "from": "09:00",
+          "to": "17:00"
+        },
+        "days": {
+          "monday": true,
+          "tuesday": true,
+          "wednesday": true,
+          "thursday": true,
+          "friday": true
+        },
+        "timezone": "America/Chicago"
+      }
+    ]
+  },
+  "sequences": [
+    {
+      "steps": [
+        {
+          "type": "email",
+          "delay": 0,
+          "variants": [
+            {
+              "subject": "Quick question for {{firstName}}",
+              "body": "Hi {{firstName}},\n\nI noticed {{companyName}} is doing interesting work in [industry]. I wanted to reach out because...\n\n[Value proposition]\n\nWould you be open to a quick 15-minute call next week?\n\nBest,\n[Your Name]"
+            }
+          ]
+        },
+        {
+          "type": "email",
+          "delay": 3,
+          "variants": [
+            {
+              "subject": "Re: Quick question for {{firstName}}",
+              "body": "Hi {{firstName}},\n\nI wanted to follow up on my previous email. I know you're busy, so I'll keep this brief.\n\n[Quick recap of value proposition]\n\nWould love to share how we've helped companies like {{companyName}}.\n\nBest,\n[Your Name]"
+            }
+          ]
+        },
+        {
+          "type": "email",
+          "delay": 5,
+          "variants": [
+            {
+              "subject": "Final follow-up",
+              "body": "Hi {{firstName}},\n\nI don't want to be a pest, so this will be my last email.\n\nIf you're interested in learning more, just reply to this email. If not, no worries at all.\n\nBest of luck with {{companyName}}!\n\n[Your Name]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

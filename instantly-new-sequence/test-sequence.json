@@ -1,0 +1,48 @@
+{
+  "name": "Test Sequence - Claude Code",
+  "campaign_schedule": {
+    "schedules": [
+      {
+        "name": "Business Hours",
+        "timing": {
+          "from": "09:00",
+          "to": "17:00"
+        },
+        "days": {
+          "monday": true,
+          "tuesday": true,
+          "wednesday": true,
+          "thursday": true,
+          "friday": true
+        },
+        "timezone": "America/Chicago"
+      }
+    ]
+  },
+  "sequences": [
+    {
+      "steps": [
+        {
+          "type": "email",
+          "delay": 0,
+          "variants": [
+            {
+              "subject": "Test email from Claude Code - Hello {{firstName}}",
+              "body": "Hi {{firstName}},\n\nThis is a test email created by Claude Code using the Instantly API.\n\nThis is the first email in the sequence.\n\nBest regards,\nClaude"
+            }
+          ]
+        },
+        {
+          "type": "email",
+          "delay": 2,
+          "variants": [
+            {
+              "subject": "Re: Test email - Following up with {{firstName}}",
+              "body": "Hi {{firstName}},\n\nThis is the second email in the test sequence (sent 2 days after the first).\n\nJust testing the follow-up functionality!\n\nBest regards,\nClaude"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
